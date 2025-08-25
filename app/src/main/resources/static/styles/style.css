@@ -1,0 +1,225 @@
+.song-header, .song-item {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.5fr 2fr 2fr 2fr 3fr;
+    gap: 10px;
+    padding: 5px 10px;
+    align-items: center;
+}
+
+.song-header {
+    font-weight: bold;
+    border-bottom: 2px solid #ecf3f4;
+    background-color: #ecf3f4;
+    margin-bottom: 5px;
+    margin-top: 10px;
+}
+
+.create-song-header {
+    display: grid;
+    grid-template-columns: 8fr 2fr 2fr 2fr 6fr;
+    /*grid-template-columns: 8fr 2fr 2fr 2fr 6fr;*/
+    gap: 10px;
+    padding: 5px 10px;
+    align-items: center;
+    font-weight: bold;
+    border-bottom: 2px solid #ecf3f4;
+    background-color: #ecf3f4;
+    margin-bottom: 5px;
+    margin-top: 10px;
+}
+
+.song-item {
+    border-bottom: 1px solid #ccc;
+}
+
+body {
+    font-family: Geneva, Arial, Helvetica, sans-serif;
+    background-color: #f7f7f7;
+    color: #333;
+    margin: 0;
+    padding: 0 20px 20px 20px;
+}
+
+h1, h2 {
+    color: #333333;
+    margin: 0;
+}
+
+header {
+    background-color: #374243;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 15px;
+}
+
+header h1 {
+    font-size: 2em;
+    margin: 0;
+}
+
+header h1 a {
+    text-decoration: none;
+    color: #ecf3f4;
+}
+
+header h1 a:hover {
+    color: #d8d8dd;
+}
+
+.top-menu {
+    font-size: 1em;
+    display: flex;
+    gap: 15px;
+}
+
+.top-menu a {
+    text-decoration: none;
+    color: #ecf3f4;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: background-color 0.2s;
+}
+
+.top-menu a:hover {
+    background-color: #5c6f70;
+}
+
+section {
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    background-color: #fff;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    border-radius: 3px;
+}
+
+button {
+    margin: 0 5px 0 0;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #0077cc;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #005fa3;
+}
+
+#pagination-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+#pagination-controls span {
+    font-weight: bold;
+}
+
+.more {
+    color: #0077cc;
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.author-header, .author-item,
+.album-header, .album-item {
+    display: grid;
+    gap: 10px;
+    padding: 5px 10px;
+    align-items: center;
+}
+
+.author-header {
+    grid-template-columns: 3fr 1fr 4fr 3fr;
+    font-weight: bold;
+    border-bottom: 2px solid #ecf3f4;
+    background-color: #ecf3f4;
+    margin-bottom: 5px;
+}
+
+.author-item {
+    grid-template-columns: 3fr 1fr 4fr 3fr;
+    border-bottom: 1px solid #ccc;
+}
+
+.album-header {
+    grid-template-columns: 3fr 1fr 2fr 4fr 2fr 3fr;
+    font-weight: bold;
+    border-bottom: 2px solid #ecf3f4;
+    background-color: #ecf3f4;
+    margin-bottom: 5px;
+}
+
+.album-item {
+    grid-template-columns: 3fr 1fr 2fr 4fr 2fr 3fr;
+    border-bottom: 1px solid #ccc;
+}
+
+.author-item .more,
+.album-item .more,
+.song-item .more {
+    color: #0077cc;
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.duration{
+    display: flex;
+
+}
+
+.create-form-input {
+    /*display: flex;*/
+    /*gap: 10px;*/
+    /*flex-wrap: wrap;*/
+    /*margin-top: 10px;*/
+    display: grid;
+    grid-template-columns: 8fr 2fr 2fr 2fr 6fr;
+    gap: 10px;
+    /*padding: 5px 10px;*/
+    align-items: center;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="date"],
+select {
+    font-family: Geneva, Arial, Helvetica, sans-serif;
+    padding: 5px 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 1em;
+    flex: 1 1 auto;
+}
+
+.search-controls {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+.create-form {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    justify-content: space-between;
+}
+.test2 {
+    align-content: flex-end;
+}
+.submit-button {
+    height: 32px;
+}
+.test1 {
+    flex-grow: 2;
+}

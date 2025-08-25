@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Albums Management</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+<header>
+    <h1><a href="index.html">Music Lib</a></h1>
+    <nav class="top-menu">
+        <a href="songs.html">Songs</a>
+        <a href="albums.html">Albums</a>
+        <a href="authors.html">Authors</a>
+    </nav>
+</header>
+
+<main>
+    <section>
+        <h2>Search Albums</h2>
+        <div class="search-controls">
+            <input type="text" id="searchInput" placeholder="Enter search value">
+            <select id="searchType">
+                <option value="all">All albums</option>
+                <option value="name">By Name</option>
+                <option value="songName">By Song Name</option>
+                <option value="genre">By Genre</option>
+                <option value="albumId">By Album Id</option>
+                <option value="songId">By Song Id</option>
+                <option value="filter">By Filter</option>
+            </select>
+            <button onclick="searchAlbums()">Search</button>
+        </div>
+
+        <div class="album-header">
+            <div>Name</div>
+            <div>ID</div>
+            <div>Duration</div>
+            <div>Songs</div>
+            <div>Genres</div>
+        </div>
+        <div id="search-results" class="album-list"></div>
+
+        <div id="pagination-controls"></div>
+    </section>
+
+    <section>
+        <h2>Create Album</h2>
+        <form id="createAlbumForm" class="create-form">
+            <input type="text" id="albumName" placeholder="Name" required>
+            <button type="submit">Create</button>
+        </form>
+    </section>
+</main>
+
+<script src="scripts/albums.js"></script>
+</body>
+</html>
+<**

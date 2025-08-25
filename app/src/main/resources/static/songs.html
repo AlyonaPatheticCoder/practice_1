@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Songs Management</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+<header>
+    <h1><a href="index.html">Music Lib</a></h1>
+    <nav class="top-menu">
+        <a href="songs.html">Songs</a>
+        <a href="albums.html">Albums</a>
+        <a href="authors.html">Authors</a>
+    </nav>
+</header>
+
+<main>
+    <section>
+        <h2>Search Songs</h2>
+        <div class="search-controls">
+            <input type="text" id="searchInput" placeholder="Enter search value">
+            <select id="searchType">
+                <option value="all">All songs</option>
+                <option value="name">By Name</option>
+                <option value="authorName">By Author Name</option>
+                <option value="albumName">By Album Name</option>
+                <option value="genre">By Genre</option>
+                <option value="songId">By Song Id</option>
+                <option value="authorId">By Author Id</option>
+                <option value="albumId">By Album Id</option>
+                <option value="filter">By Filter</option>
+            </select>
+            <button onclick="searchSongs()">Search</button>
+        </div>
+
+        <div class="song-header">
+            <div>Name</div>
+            <div>ID</div>
+            <div>Duration</div>
+            <div>Release Date</div>
+            <div>Authors</div>
+            <div>Albums</div>
+            <div>Genres</div>
+        </div>
+        <div id="search-results" class="song-list"></div>
+        <div id="pagination-controls"></div>
+    </section>
+
+    <section>
+        <h2>Create Song</h2>
+        <form id="createSongForm" class="create-form">
+            <div class="test1">
+                <div class="create-song-header">
+                    <div>Name</div>
+                    <div>Duration</div>
+                    <div></div>
+                    <div></div>
+                    <div>Release Date</div>
+                </div>
+                <div class="create-form-input">
+                    <input type="text" id="songName" placeholder="Name" required>
+                    <input type="number" id="hours" min="0" max="12" placeholder="HH">
+                    <input type="number" id="minutes" min="0" max="59" placeholder="MM">
+                    <input type="number" id="seconds" min="0" max="59" placeholder="SS">
+                    <input type="date" id="releaseDate" placeholder="Release Date">
+                </div>
+            </div>
+            <div class="test2">
+                <button type="submit" class="submit-button">Create</button>
+            </div>
+
+        </form>
+    </section>
+</main>
+
+<script src="scripts/songs.js"></script>
+</body>
+</html>

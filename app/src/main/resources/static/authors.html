@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Authors Management</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+<header>
+    <h1><a href="index.html">Music Lib</a></h1>
+    <nav class="top-menu">
+        <a href="songs.html">Songs</a>
+        <a href="albums.html">Albums</a>
+        <a href="authors.html">Authors</a>
+    </nav>
+</header>
+
+<main>
+    <section>
+        <h2>Search Authors</h2>
+        <div class="search-controls">
+            <input type="text" id="searchInput" placeholder="Enter search value">
+            <select id="searchType">
+                <option value="all">All authors</option>
+                <option value="name">By Name</option>
+                <option value="songName">By Song Name</option>
+                <option value="authorId">By Author Id</option>
+                <option value="songId">By Song Id</option>
+                <option value="filter">By Filter</option>
+            </select>
+            <button onclick="searchAuthors()">Search</button>
+        </div>
+
+        <div class="author-header">
+            <div>Name</div>
+            <div>ID</div>
+            <div>Songs</div>
+        </div>
+        <div id="search-results" class="author-list"></div>
+        <div id="pagination-controls"></div>
+    </section>
+
+    <section>
+        <h2>Create Author</h2>
+        <form id="createAuthorForm" class="create-form">
+            <input type="text" id="authorName" placeholder="Name" required>
+            <button type="submit">Create</button>
+        </form>
+    </section>
+</main>
+
+<script src="scripts/authors.js"></script>
+</body>
+</html>

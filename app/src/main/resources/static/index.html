@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Music Library</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+<header>
+    <h1><a href="index.html">Music Lib</a></h1>
+    <nav class="top-menu">
+        <a href="songs.html">Songs</a>
+        <a href="albums.html">Albums</a>
+        <a href="authors.html">Authors</a>
+    </nav>
+</header>
+
+<main>
+    <section>
+        <h2>All Songs</h2>
+        <div class="song-header">
+            <div>Name</div>
+            <div>ID</div>
+            <div>Duration</div>
+            <div>Release Date</div>
+            <div>Authors</div>
+            <div>Albums</div>
+            <div>Genres</div>
+        </div>
+        <div id="song-list" class="song-list"></div>
+        <div id="pagination-controls"></div>
+    </section>
+</main>
+
+<script src="scripts/app.js"></script>
+<script>
+    loadAllSongs();
+</script>
+
+</body>
+</html>
